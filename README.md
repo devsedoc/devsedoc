@@ -4,17 +4,19 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/devangsharmaa"><img src="https://img.shields.io/badge/LinkedIn-Connect-0D1117?style=for-the-badge&labelColor=0EA5E9" alt="LinkedIn" /></a>
+  <a href="https://devsedoc.github.io"><img src="https://img.shields.io/badge/Portfolio-Visit-0D1117?style=for-the-badge&labelColor=0EA5E9" alt="Portfolio" /></a>
   <a href="https://github.com/devsedoc?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-0D1117?style=for-the-badge&labelColor=8B5CF6&logo=github&logoColor=white" alt="GitHub repositories" /></a>
 </p>
 
 ## About Me
 
-I'm a full-stack web developer who likes building complete products: clean, responsive interfaces on the front end, with solid APIs and data models behind them.
-Most of my work is on the MERN stack, and I enjoy taking an idea from a rough sketch all the way to a working, deployed app.
+I'm a third-year Computer Science and Business Systems student at DSCE, Bengaluru, and I build full-stack web apps.
+Most of my work is on the MERN stack. Lately I've been adding AI features with the Gemini API and picking up TypeScript and Next.js.
 
-- 💻 Focused on **full-stack web development** with React, Node.js, Express and MongoDB
-- 🌱 Strengthening problem solving with **Data Structures & Algorithms in C++**
-- 🤝 Open to web development internships, collaborations and interesting projects
+- Building full-stack apps with React, Node.js, Express and MongoDB
+- Contributing to open source: reported bugs in and sent a fix to [Sugar Labs Music Blocks](https://github.com/sugarlabs/musicblocks) (under review)
+- Currently learning Next.js and PostgreSQL, and practising DSA in C++
+- Open to web development internships (remote or Bengaluru)
 
 ## Featured Projects
 
@@ -23,25 +25,27 @@ Most of my work is on the MERN stack, and I enjoy taking an idea from a rough sk
     <td width="50%" valign="top">
       <h3><a href="https://github.com/devsedoc/learnloop">Learnloop</a></h3>
       <p><a href="https://learnloop-devsedoc.vercel.app">Live site</a></p>
-      <p>A full-stack course platform built on the MERN stack. Instructors create and publish courses, students browse, enroll and learn, with authentication and separate role-based dashboards for each.</p>
+      <p>A course platform for students and instructors. I built it while following a MERN course, then redesigned and extended it on my own: OTP email sign-up, JWT auth with role-based dashboards, Razorpay checkout verified on the server, and AI-drafted course descriptions from the Gemini API.</p>
       <p>
         <img src="https://img.shields.io/badge/React-0EA5E9?style=flat-square" alt="React" />
+        <img src="https://img.shields.io/badge/Redux_Toolkit-0EA5E9?style=flat-square" alt="Redux Toolkit" />
         <img src="https://img.shields.io/badge/Tailwind_CSS-0EA5E9?style=flat-square" alt="Tailwind CSS" />
         <img src="https://img.shields.io/badge/Node.js-8B5CF6?style=flat-square" alt="Node.js" />
         <img src="https://img.shields.io/badge/Express.js-8B5CF6?style=flat-square" alt="Express.js" />
         <img src="https://img.shields.io/badge/MongoDB-8B5CF6?style=flat-square" alt="MongoDB" />
+        <img src="https://img.shields.io/badge/Gemini_API-8B5CF6?style=flat-square" alt="Gemini API" />
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/devsedoc/aegis-care-fall-detection">Aegis Care</a></h3>
-      <p>A hardware and AI project outside my usual web work: a fall detection system where a wearable built on an ESP8266 and MPU6050 detects falls in real time, an Android companion app sends the alert, and a Gemini-based assistant adds a conversational layer on top.</p>
+      <h3><a href="https://github.com/devsedoc/llm-cost-optimizer">ModelThrift</a></h3>
+      <p><a href="https://modelthrift.vercel.app">Live site</a></p>
+      <p>Shows teams what they spend on LLM APIs each month and how much cheaper models, caching, batching and routing would save, using list prices for 25 models from 6 providers. You can describe your usage in plain English and Gemini fills in the form, checked against a schema. Tests run in CI on every push.</p>
       <p>
-        <img src="https://img.shields.io/badge/ESP8266-0EA5E9?style=flat-square" alt="ESP8266" />
-        <img src="https://img.shields.io/badge/MPU6050-0EA5E9?style=flat-square" alt="MPU6050" />
-        <img src="https://img.shields.io/badge/Arduino-0EA5E9?style=flat-square" alt="Arduino" />
-        <img src="https://img.shields.io/badge/Android-8B5CF6?style=flat-square" alt="Android" />
-        <img src="https://img.shields.io/badge/Java-8B5CF6?style=flat-square" alt="Java" />
+        <img src="https://img.shields.io/badge/Next.js-0EA5E9?style=flat-square" alt="Next.js" />
+        <img src="https://img.shields.io/badge/TypeScript-0EA5E9?style=flat-square" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/PostgreSQL-8B5CF6?style=flat-square" alt="PostgreSQL" />
         <img src="https://img.shields.io/badge/Gemini_API-8B5CF6?style=flat-square" alt="Gemini API" />
+        <img src="https://img.shields.io/badge/Vitest-8B5CF6?style=flat-square" alt="Vitest" />
       </p>
     </td>
   </tr>
@@ -58,16 +62,21 @@ Most of my work is on the MERN stack, and I enjoy taking an idea from a rough sk
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/devsedoc/DevDetective">DevDetective</a></h3>
-      <p><a href="https://devsedoc.github.io/DevDetective/">Live site</a></p>
-      <p>Looks up any GitHub user through the GitHub REST API and shows their profile, repositories, followers and links, with a saved dark mode.</p>
+      <h3><a href="https://github.com/devsedoc/aegis-care-fall-detection">Aegis Care</a></h3>
+      <p>A hardware and AI project outside my usual web work: a fall detection system where a wearable built on an ESP8266 and MPU6050 detects falls in real time, an Android companion app sends the alert, and a Gemini-based assistant adds a conversational layer on top.</p>
       <p>
-        <img src="https://img.shields.io/badge/JavaScript-0EA5E9?style=flat-square" alt="JavaScript" />
-        <img src="https://img.shields.io/badge/GitHub_API-8B5CF6?style=flat-square" alt="GitHub API" />
+        <img src="https://img.shields.io/badge/ESP8266-0EA5E9?style=flat-square" alt="ESP8266" />
+        <img src="https://img.shields.io/badge/MPU6050-0EA5E9?style=flat-square" alt="MPU6050" />
+        <img src="https://img.shields.io/badge/Arduino-0EA5E9?style=flat-square" alt="Arduino" />
+        <img src="https://img.shields.io/badge/Android-8B5CF6?style=flat-square" alt="Android" />
+        <img src="https://img.shields.io/badge/Java-8B5CF6?style=flat-square" alt="Java" />
+        <img src="https://img.shields.io/badge/Gemini_API-8B5CF6?style=flat-square" alt="Gemini API" />
       </p>
     </td>
   </tr>
 </table>
+
+Smaller projects: [DevDetective](https://github.com/devsedoc/DevDetective) (GitHub profile finder), [Tic-tac-toe](https://github.com/devsedoc/tictactoe), [Password generator](https://github.com/devsedoc/password-generator)
 
 ## Tech Stack
 
@@ -75,15 +84,15 @@ Most of my work is on the MERN stack, and I enjoy taking an idea from a rough sk
   <tr>
     <td><b>Languages</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=cpp,java,js" height="38" alt="C++, Java, JavaScript" /><br/>
-      <sub>C++ · Java · JavaScript</sub>
+      <img src="https://skillicons.dev/icons?i=cpp,java,js,ts" height="38" alt="C++, Java, JavaScript, TypeScript" /><br/>
+      <sub>C++ · Java · JavaScript · TypeScript</sub>
     </td>
   </tr>
   <tr>
     <td><b>Frontend</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=html,css,tailwind,react" height="38" alt="HTML5, CSS3, Tailwind CSS, React" /><br/>
-      <sub>HTML5 · CSS3 · Tailwind CSS · React</sub>
+      <img src="https://skillicons.dev/icons?i=html,css,tailwind,react,redux" height="38" alt="HTML5, CSS3, Tailwind CSS, React, Redux" /><br/>
+      <sub>HTML5 · CSS3 · Tailwind CSS · React · Redux Toolkit</sub>
     </td>
   </tr>
   <tr>
@@ -96,8 +105,15 @@ Most of my work is on the MERN stack, and I enjoy taking an idea from a rough sk
   <tr>
     <td><b>Tools</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" height="38" alt="Git, GitHub, VS Code, Postman" /><br/>
-      <sub>Git · GitHub · VS Code · Postman</sub>
+      <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel" height="38" alt="Git, GitHub, VS Code, Postman, Vercel" /><br/>
+      <sub>Git · GitHub · VS Code · Postman · Vercel</sub>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Currently learning</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=nextjs,postgres" height="38" alt="Next.js, PostgreSQL" /><br/>
+      <sub>Next.js · PostgreSQL (used in ModelThrift)</sub>
     </td>
   </tr>
   <tr>
