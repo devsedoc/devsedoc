@@ -1,4 +1,4 @@
-name: Redraw README graphs
+name: Redraw activity graph
 
 on:
   schedule:
@@ -8,8 +8,8 @@ on:
     branches:
       - main
     paths:
-      - .github/workflows/graphs.yml
-      - scripts/graphs.mjs
+      - .github/workflows/activity.yml
+      - scripts/activity.mjs
 
 permissions:
   contents: write
@@ -20,15 +20,15 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v5
-      - run: node scripts/graphs.mjs
+      - run: node scripts/activity.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      - name: Commit if the graphs changed
+      - name: Commit if the graph changed
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
-          git add assets
+          git add assets/activity.svg
           git diff --cached --quiet && exit 0
-          git commit -m "Update README graphs"
+          git commit -m "Update activity graph"
           git pull --rebase
           git push
