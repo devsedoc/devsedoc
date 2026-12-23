@@ -13,7 +13,7 @@
 I'm a third-year Computer Science and Business Systems student at DSCE, Bengaluru, and I build full-stack web apps.
 Most of my work is on the MERN stack. Lately I've been adding AI features with the Gemini API and picking up TypeScript and Next.js.
 
-- Contributing to open source: reported bugs in and sent a fix to [Sugar Labs Music Blocks](https://github.com/sugarlabs/musicblocks) (under review)
+- Contributing to open source: [first fix merged](https://github.com/sugarlabs/musicblocks/pull/11484) in Sugar Labs Music Blocks, with [3 more pull requests](https://github.com/sugarlabs/musicblocks/pulls?q=is%3Apr+author%3Adevsedoc) under review
 - Currently learning Next.js and PostgreSQL, and practising DSA in C++
 - Open to web development internships (remote or Bengaluru)
 
