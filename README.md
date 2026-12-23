@@ -53,7 +53,7 @@ I'm a third-year Computer Science and Business Systems student at DSCE, Bengalur
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,redux,tailwind,nextjs,nodejs,express,mongodb,postgres,js,ts,cpp,java&theme=dark">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Credux%2Ctailwind%2Cnextjs%2Cnodejs%2Cexpress%2Cmongodb%2Cpostgres%2Cjs%2Cts%2Ccpp%2Cjava&theme=dark">
     <img src="https://skillicons.dev/icons?i=react,redux,tailwind,nextjs,nodejs,express,mongodb,postgres,js,ts,cpp,java&theme=light" alt="React, Redux, Tailwind CSS, Next.js, Node.js, Express, MongoDB, PostgreSQL, JavaScript, TypeScript, C++, Java">
   </picture>
 </p>
