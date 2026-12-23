@@ -130,6 +130,10 @@ Smaller projects: [DevDetective](https://github.com/devsedoc/DevDetective) (GitH
   <img width="100%" src="./assets/activity.svg" alt="Plus-shaped graph of my commits, pull requests, issues and code reviews, with contributions, longest streak and active days" />
 </p>
 
+### My past year, eaten by a snake
+
+Each square is one day, and a stronger blue means more contributions. The snake eats every day I was active, and the bar below fills up as it goes.
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/devsedoc/devsedoc/output/snake-dark.svg" />
