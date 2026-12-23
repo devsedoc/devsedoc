@@ -39,7 +39,7 @@ let run = 0, longest = 0;
 for (const d of days) longest = Math.max(longest, (run = d.n ? run + 1 : 0));
 
 /* Drawing. Square-root scale, so small numbers stay visible next to commits. */
-const cx = 270, cy = 190, R = 92, top = Math.max(commits, prs, issues, reviews);
+const cx = 270, cy = 190, R = 108, top = Math.max(commits, prs, issues, reviews);
 const len = (v) => (v ? Math.max(14, R * Math.sqrt(v / top)) : 0);
 const tips = [[cx, cy - len(commits)], [cx + len(prs), cy], [cx, cy + len(issues)], [cx - len(reviews), cy]].map((p) => p.map((v) => v.toFixed(1)));
 const text = (x, y, s, size, fill, more = "") => `<text x="${x}" y="${y}" font-size="${size}" fill="${fill}" ${more}>${s}</text>`;
@@ -59,10 +59,11 @@ writeFileSync(new URL("../assets/activity.svg", import.meta.url), `<svg xmlns="h
 </defs>
 <style>text{font-family:"Segoe UI",Ubuntu,Helvetica,Arial,sans-serif}.shape{transform-origin:${cx}px ${cy}px;animation:open .9s cubic-bezier(.22,1,.36,1) both}@keyframes open{from{transform:scale(.4)}}@media(prefers-reduced-motion:reduce){.shape{animation:none}}</style>
 <g clip-path="url(#card)"><rect width="840" height="380" fill="#0D1117"/><rect width="840" height="380" fill="url(#dots)"/><circle cx="${cx}" cy="${cy}" r="230" fill="url(#glow)"/></g>
-<path d="M${cx} ${cy - R}V${cy + R}M${cx - R} ${cy}H${cx + R}" stroke="#21262D" stroke-width="30" stroke-linecap="round"/>
+<path d="M${cx} ${cy - R}V${cy + R}M${cx - R} ${cy}H${cx + R}" stroke="#30363D" stroke-width="4" stroke-linecap="round"/>
 <g class="shape"><path d="M${tips.map((p) => p.join(" ")).join("L")}Z" fill="#8B5CF6" fill-opacity=".28"/>
-<path d="${tips.map((p) => `M${cx} ${cy}L${p.join(" ")}`).join("")}" stroke="url(#fill)" stroke-width="30" stroke-linecap="round"/></g>
-${arm(cx, cy - R - 50, commits, "Commits", "middle")}${arm(cx + R + 28, cy - 4, prs, "Pull requests", "start")}${arm(cx, cy + R + 42, issues, "Issues", "middle")}${arm(cx - R - 28, cy - 4, reviews, "Code review", "end")}
+<path d="${tips.map((p) => `M${cx} ${cy}L${p.join(" ")}`).join("")}" stroke="url(#fill)" stroke-width="4" stroke-linecap="round"/>
+${tips.map(([x, y]) => `<circle cx="${x}" cy="${y}" r="5" fill="#0D1117" stroke="#38BDF8" stroke-width="3"/>`).join("")}</g>
+${arm(cx, cy - R - 38, commits, "Commits", "middle")}${arm(cx + R + 16, cy - 4, prs, "Pull requests", "start")}${arm(cx, cy + R + 32, issues, "Issues", "middle")}${arm(cx - R - 16, cy - 4, reviews, "Code review", "end")}
 <path d="M540 70V310" stroke="#30363D"/>
 ${stat(104, total, "contributions this past year")}${stat(204, longest, `${longest === 1 ? "day" : "days"} in my longest streak`)}${stat(304, active, "active days this past year")}
 <rect x=".5" y=".5" width="839" height="379" rx="12" fill="none" stroke="#30363D"/>
