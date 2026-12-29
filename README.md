@@ -10,12 +10,17 @@
 
 ## About Me
 
-I'm a third-year Computer Science and Business Systems student at DSCE, Bengaluru, and I build full-stack web apps.
-Most of my work is on the MERN stack. Lately I've been adding AI features with the Gemini API and picking up TypeScript and Next.js.
+I'm a third-year Computer Science and Business Systems student at DSCE, Bengaluru, graduating in 2028. I build and deploy full-stack web apps with the MERN stack, and I've added Gemini API features to two live apps.
 
-- Contributing to open source: [3 pull requests merged](https://github.com/sugarlabs/musicblocks/pulls?q=is%3Apr+author%3Adevsedoc+is%3Amerged) in Sugar Labs Music Blocks, with [1 more](https://github.com/sugarlabs/musicblocks/pull/11591) under review
-- Currently learning Next.js and PostgreSQL, and practising DSA in C++
-- Open to web development internships (remote or Bengaluru)
+- **Looking for:** a software development internship, remote from 18 January 2027 or in a Bengaluru office from February
+- **Learning:** TypeScript, Next.js and PostgreSQL, all used in ModelThrift
+
+## Open Source
+
+**7 pull requests merged** in two projects since December 2026.
+
+- **[Sugar Labs Music Blocks](https://github.com/sugarlabs/musicblocks)**, a visual programming tool for learning music and code: [3 merged](https://github.com/sugarlabs/musicblocks/pulls?q=is%3Apr+author%3Adevsedoc+is%3Amerged), [1 under review](https://github.com/sugarlabs/musicblocks/pull/11591). Made chord names follow the chosen language, and added missing key letters to the Music Keyboard.
+- **[LinkID](https://github.com/vishnukothakapu/linkid)**, one page for all your profile links: [4 merged](https://github.com/vishnukothakapu/linkid/pulls?q=is%3Apr+author%3Adevsedoc+is%3Amerged). Fixed new database setups by adding a missing migration, and fixed drag and drop.
 
 ## Featured Projects
 
@@ -24,7 +29,7 @@ Most of my work is on the MERN stack. Lately I've been adding AI features with t
     <td width="50%" valign="top">
       <h3><a href="https://github.com/devsedoc/learnloop">Learnloop</a></h3>
       <p><a href="https://learnloop-devsedoc.vercel.app">Live site</a></p>
-      <p>A course platform for students and instructors. Started from a MERN course, then redesigned and extended on my own with role-based dashboards, verified Razorpay checkout and AI-drafted course descriptions.</p>
+      <p>A course platform with student and instructor roles, Razorpay checkout and AI-drafted course descriptions. Started from a MERN course project, then I redesigned every page and closed security holes in the original code, including one that let anyone sign up as an admin.</p>
       <p>
         <img src="https://img.shields.io/badge/React-0EA5E9?style=flat-square" alt="React" />
         <img src="https://img.shields.io/badge/Redux_Toolkit-0EA5E9?style=flat-square" alt="Redux Toolkit" />
@@ -37,8 +42,8 @@ Most of my work is on the MERN stack. Lately I've been adding AI features with t
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/devsedoc/llm-cost-optimizer">ModelThrift</a></h3>
-      <p><a href="https://modelthrift.vercel.app">Live site</a></p>
-      <p>Shows teams what they spend on LLM APIs each month and how to cut it, across 25 models from 6 providers. Describe your usage in plain English and Gemini fills in the form.</p>
+      <p><a href="https://modelthrift.vercel.app">Live site</a> · <a href="https://www.youtube.com/watch?v=AaVxza98kHQ">Demo video</a></p>
+      <p>Shows teams what they spend on LLM APIs and what cheaper models, caching, batching and routing would save, across 25 models from 6 providers. Describe your usage in plain English and Gemini fills in the form. 123 tests run on every push. Built with AI coding tools.</p>
       <p>
         <img src="https://img.shields.io/badge/Next.js-0EA5E9?style=flat-square" alt="Next.js" />
         <img src="https://img.shields.io/badge/TypeScript-0EA5E9?style=flat-square" alt="TypeScript" />
@@ -52,7 +57,7 @@ Most of my work is on the MERN stack. Lately I've been adding AI features with t
     <td width="50%" valign="top">
       <h3><a href="https://github.com/devsedoc/skycast">Skycast</a></h3>
       <p><a href="https://devsedoc.github.io/skycast/">Live site</a></p>
-      <p>A weather app with city search, hourly and 7-day forecasts, and saved favourites. Covered by unit tests.</p>
+      <p>Current, 24-hour and 7-day forecasts with keyboard-friendly city search and “use my location”. Tests run before every deploy.</p>
       <p>
         <img src="https://img.shields.io/badge/React-0EA5E9?style=flat-square" alt="React" />
         <img src="https://img.shields.io/badge/TypeScript-0EA5E9?style=flat-square" alt="TypeScript" />
@@ -83,15 +88,15 @@ Smaller projects: [DevDetective](https://github.com/devsedoc/DevDetective) (GitH
   <tr>
     <td><b>Languages</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=cpp,java,js,ts" height="38" alt="C++, Java, JavaScript, TypeScript" /><br/>
-      <sub>C++ · Java · JavaScript · TypeScript</sub>
+      <img src="https://skillicons.dev/icons?i=js,py,cpp" height="38" alt="JavaScript, Python, C++" /><br/>
+      <sub>JavaScript · Python · C++</sub>
     </td>
   </tr>
   <tr>
     <td><b>Frontend</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=html,css,tailwind,react,redux" height="38" alt="HTML5, CSS3, Tailwind CSS, React, Redux" /><br/>
-      <sub>HTML5 · CSS3 · Tailwind CSS · React · Redux Toolkit</sub>
+      <img src="https://skillicons.dev/icons?i=react,redux,tailwind,vite,html,css" height="38" alt="React, Redux Toolkit, Tailwind CSS, Vite, HTML, CSS" /><br/>
+      <sub>React · Redux Toolkit · Tailwind CSS · Vite · HTML · CSS</sub>
     </td>
   </tr>
   <tr>
@@ -102,17 +107,17 @@ Smaller projects: [DevDetective](https://github.com/devsedoc/DevDetective) (GitH
     </td>
   </tr>
   <tr>
-    <td><b>Tools</b></td>
+    <td><b>Testing & Tools</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel" height="38" alt="Git, GitHub, VS Code, Postman, Vercel" /><br/>
-      <sub>Git · GitHub · VS Code · Postman · Vercel</sub>
+      <img src="https://skillicons.dev/icons?i=vitest,jest,git,github,githubactions,vercel" height="38" alt="Vitest, Jest, Git, GitHub, GitHub Actions, Vercel" /><br/>
+      <sub>Vitest · Jest · Git · GitHub · GitHub Actions · Vercel · Render</sub>
     </td>
   </tr>
   <tr>
     <td><b>Currently learning</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=nextjs,postgres" height="38" alt="Next.js, PostgreSQL" /><br/>
-      <sub>Next.js · PostgreSQL (used in ModelThrift)</sub>
+      <img src="https://skillicons.dev/icons?i=ts,nextjs,postgres" height="38" alt="TypeScript, Next.js, PostgreSQL" /><br/>
+      <sub>TypeScript · Next.js · PostgreSQL</sub>
     </td>
   </tr>
   <tr>
